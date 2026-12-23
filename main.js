@@ -202,3 +202,7 @@ stamp.addEventListener('click', () => {
     else gliding = false;
   });
 });
+
+// 맨 위로 버튼 표시
+const toTop = document.querySelector('.to-top');
+new IntersectionObserver(([e]) => toTop.classList.toggle('on', !e.isIntersecting)).observe(document.querySelector('.hero'));
