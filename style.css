@@ -264,3 +264,4 @@ p{text-wrap:pretty}
 .to-top.on{opacity:1;visibility:visible;transform:none}
 .to-top:active{transform:scale(.96)}
 .to-top svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:720px){.foot .fine{padding-bottom:calc(88px + env(safe-area-inset-bottom))}}
